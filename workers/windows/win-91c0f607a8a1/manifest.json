@@ -10,9 +10,9 @@
   "worker_layer": "seed-only-copy",
   "copied_from_base": true,
   "image_ref": "ghcr.io/elijah286/labview-ci-test3-labview:win-91c0f607a8a1",
-  "build_date": "2026-11-01T10:52:51Z",
+  "build_date": "2026-12-01T04:03:06Z",
   "git_sha": "097e9fe04f2a4a59dfef0709858110f6814c765b",
-  "run_url": "https://github.com/elijah286/LabVIEW-CI-Test3/actions/runs/41299349915",
+  "run_url": "https://github.com/elijah286/LabVIEW-CI-Test3/actions/runs/46572850288",
   "vipc": [
     {
       "file": "ci-tooling.vipc",
